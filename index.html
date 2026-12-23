@@ -4,77 +4,134 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08111f">
-  <meta name="description" content="Vyomaraj AI Studio — creator growth, digital earning education, and project commercial control for façade and construction businesses.">
-  <title>Vyomaraj AI Studio | The King of the Sky</title>
+  <meta name="description" content="Vyomaraj Creator Network — an India-focused founding creator pilot for content growth, monetisation readiness, brand opportunities and digital earning education.">
+  <meta property="og:title" content="Vyomaraj Creator Network | Create. Grow. Monetise.">
+  <meta property="og:description" content="Join the founding creator pilot. Build your content presence and explore legitimate earning pathways with Vyomaraj AI Studio.">
+  <meta property="og:type" content="website">
+  <title>Vyomaraj Creator Network | Create. Grow. Monetise.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .pilot-banner{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid var(--line);border-radius:30px;color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.15em}
+    .pilot-banner:before{content:"";width:7px;height:7px;border-radius:50%;background:#75c79a}
+    .hero h1{max-width:900px}
+    .hero h1 span{white-space:nowrap}
+    .hero-note{margin-top:48px}
+    .audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+    .audience-card{padding:24px;border:1px solid var(--line);border-radius:16px;background:rgba(16,29,48,.55)}
+    .audience-card h3{font:600 19px "Space Grotesk",sans-serif;margin:0 0 9px}
+    .audience-card p{color:var(--muted);font-size:13px;margin:0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:step}
+    .step{padding:22px;border-left:2px solid var(--gold);background:rgba(16,29,48,.5)}
+    .step strong{display:block;font:600 18px "Space Grotesk",sans-serif;margin-bottom:7px}
+    .step p{margin:0;color:var(--muted);font-size:13px}
+    .notice{max-width:760px;margin:26px auto 0;padding:17px 20px;border:1px solid rgba(255,255,255,.12);border-radius:12px;color:var(--muted);font-size:12px;text-align:left}
+    .contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .contact .button{margin-top:0}
+    .faq-list{max-width:780px;margin:32px auto 0;text-align:left}
+    .faq-list details{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+    .faq-list summary{cursor:pointer;font-weight:700}
+    .faq-list p{color:var(--muted);font-size:13px;margin-bottom:0}
+    .secondary-focus{padding-top:20px}
+    @media(max-width:680px){.audience-grid,.steps{grid-template-columns:1fr}.pilot-banner{font-size:9px}.hero h1 span{white-space:normal}}
+  </style>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Vyomaraj AI Studio home">
+    <a class="brand" href="#home" aria-label="Vyomaraj home">
       <span class="brand-mark">V</span>
       <span>VYOMARAJ <small>AI STUDIO</small></span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="#studio">Studio</a>
-      <a href="#services">What we do</a>
-      <a href="#about">About</a>
-      <a class="nav-contact" href="mailto:vyomarajai@gmail.com">Contact</a>
+      <a href="#pilot">Creator pilot</a>
+      <a href="#how">How it works</a>
+      <a href="#business">Business</a>
+      <a class="nav-contact" href="#join">Join us</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-glow"></div>
-      <p class="eyebrow">INNOVATION · CREATIVITY · COMMERCIAL CONTROL</p>
-      <h1>The King<br>of the <span>Sky.</span></h1>
-      <p class="hero-copy">Ideas into impact. Build your digital presence, grow as a creator, and bring greater control to your projects with Vyomaraj AI Studio.</p>
+      <div class="pilot-banner">FOUNDING CREATOR PILOT · INDIA</div>
+      <p class="eyebrow">VYOMARAJ CREATOR NETWORK</p>
+      <h1>Create.<br><span>Grow. Monetise.</span></h1>
+      <p class="hero-copy">A practical starting point for emerging creators who want to build a consistent content presence, understand monetisation and discover legitimate opportunities across the creator economy.</p>
       <div class="hero-actions">
-        <a class="button button-primary" href="#services">Explore the Studio</a>
-        <a class="button button-secondary" href="mailto:vyomarajai@gmail.com">Talk to us</a>
+        <a class="button button-primary" href="mailto:vyomarajai@gmail.com?subject=Founding%20Creator%20Pilot%20-%20Application&body=Hello%20Vyomaraj%2C%0A%0AI%20would%20like%20to%20join%20the%20Founding%20Creator%20Pilot.%0A%0AMy%20name%3A%0ACity%2FState%3A%0AContent%20niche%3A%0APlatforms%3A%0ASocial%20profile%20links%3A%0A%0AThank%20you.">Apply to the pilot</a>
+        <a class="button button-secondary" href="#pilot">Explore the programme</a>
       </div>
-      <div class="hero-note"><span></span> BUILT FOR AMBITIOUS CREATORS AND BUSINESSES</div>
+      <div class="hero-note"><span></span> ENGLISH · HINDI · ALL-INDIA AMBITION</div>
     </section>
 
-    <section class="intro section" id="studio">
-      <p class="eyebrow">WELCOME TO VYOMARAJ</p>
-      <h2>One studio. <span>Many possibilities.</span></h2>
-      <p class="section-copy">We bring creative thinking and practical project discipline together — helping people and businesses move from plans to meaningful progress.</p>
+    <section class="intro section" id="pilot">
+      <p class="eyebrow">A NEW CREATOR INITIATIVE</p>
+      <h2>Turn your creativity into <span>opportunity.</span></h2>
+      <p class="section-copy">Vyomaraj is opening a founding creator pilot to learn with emerging creators, help them organise their content journey and make monetisation pathways easier to understand. Start small. Build consistently. Grow with transparency.</p>
+      <div class="audience-grid">
+        <article class="audience-card"><h3>New creators</h3><p>Build your niche, content plan and publishing rhythm from the ground up.</p></article>
+        <article class="audience-card"><h3>Growing creators</h3><p>Strengthen your creator profile, audience strategy and monetisation readiness.</p></article>
+        <article class="audience-card"><h3>Brands &amp; businesses</h3><p>Explore relevant creator collaborations and content-led visibility opportunities.</p></article>
+      </div>
     </section>
 
-    <section class="services section" id="services">
+    <section class="services section" id="how">
       <div class="section-heading">
-        <p class="eyebrow">OUR FOCUS</p>
-        <h2>What we do</h2>
+        <p class="eyebrow">THE FIRST STEP</p>
+        <h2>How the pilot works</h2>
       </div>
-      <div class="service-grid">
+      <div class="steps">
+        <div class="step"><strong>01 · Tell us about you</strong><p>Share your niche, location, platforms and the kind of content you want to create.</p></div>
+        <div class="step"><strong>02 · Build your plan</strong><p>We review your starting point and identify practical content and growth priorities.</p></div>
+        <div class="step"><strong>03 · Explore earning paths</strong><p>Learn about eligible platform monetisation, affiliate programmes, brand partnerships and digital products.</p></div>
+      </div>
+      <div class="notice"><strong>Transparency matters.</strong> Joining the pilot does not guarantee followers, income, sponsorships or brand deals. Platform monetisation and affiliate earnings depend on each platform's eligibility rules, audience response and partner terms. We do not sell fake engagement or promise guaranteed returns.</div>
+    </section>
+
+    <section class="about section" id="business">
+      <p class="eyebrow">VYOMARAJ AI STUDIO</p>
+      <h2>Creator economy meets <span>practical execution.</span></h2>
+      <p class="section-copy">Our first public focus is creator growth and digital earning education. Vyomaraj AI Studio also retains its Project Commercial Control work for ACP, aluminium, glazing, façade and construction businesses — including BOQ, quantity and cost visibility support.</p>
+      <div class="service-grid secondary-focus">
         <article class="service-card">
-          <div class="card-number">01 / CREATOR STUDIO</div>
-          <h3>Creator growth &amp; digital earning</h3>
-          <p>Content strategy, platform education, creative workflows, and guidance on legitimate earning opportunities for digital creators.</p>
+          <div class="card-number">01 / CREATOR NETWORK</div>
+          <h3>Creator growth &amp; earning readiness</h3>
+          <p>Content planning, platform education, creative workflows and guidance on legitimate monetisation opportunities.</p>
           <span class="card-tag">CREATE · LEARN · GROW</span>
         </article>
         <article class="service-card">
           <div class="card-number">02 / PROJECT COMMERCIAL CONTROL</div>
           <h3>Clarity for complex projects</h3>
-          <p>Commercial and project-control support for ACP, aluminium, glazing, façade, and construction contractors — from quantities and BOQs to cost and progress visibility.</p>
+          <p>Commercial and project-control support for façade and construction contractors — from quantities and BOQs to cost and progress visibility.</p>
           <span class="card-tag">PLAN · CONTROL · DELIVER</span>
         </article>
       </div>
     </section>
 
-    <section class="about section" id="about">
-      <p class="eyebrow">OUR APPROACH</p>
-      <h2>Practical thinking.<br><span>Forward momentum.</span></h2>
-      <p class="section-copy">Vyomaraj AI Studio is focused on useful ideas, responsible technology, and tools that help creators and businesses work smarter. Our ambition is All India, with communication in English and Hindi.</p>
+    <section class="section" id="faq">
+      <div class="section-heading">
+        <p class="eyebrow">GOOD TO KNOW</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>Who can apply?</summary><p>Emerging and established creators based in India, across niches and languages, can contact us. We will review applications individually.</p></details>
+        <details><summary>Does the pilot guarantee income?</summary><p>No. We provide guidance and explore opportunities; earnings depend on platform eligibility, audience performance and third-party programme terms.</p></details>
+        <details><summary>Which platforms are in focus?</summary><p>Our initial focus is YouTube, Instagram and Facebook. We will not promote TikTok as part of this India launch.</p></details>
+        <details><summary>Is the AI agent platform fully launched?</summary><p>No. The creator initiative is opening as a pilot while the underlying Vyomaraj software continues to develop. We will clearly identify features as they become available.</p></details>
+      </div>
     </section>
 
-    <section class="contact section">
-      <p class="eyebrow">START A CONVERSATION</p>
-      <h2>Have an idea?<br><span>Let's move it forward.</span></h2>
-      <a class="button button-primary" href="mailto:vyomarajai@gmail.com">vyomarajai@gmail.com</a>
+    <section class="contact section" id="join">
+      <p class="eyebrow">FOUNDING CREATOR PILOT · NOW OPEN FOR ENQUIRIES</p>
+      <h2>Your next chapter<br><span>starts with a conversation.</span></h2>
+      <p class="section-copy">Tell us what you create, where you are based and what you want to build.</p>
+      <div class="contact-actions">
+        <a class="button button-primary" href="mailto:vyomarajai@gmail.com?subject=Founding%20Creator%20Pilot%20-%20Application&body=Hello%20Vyomaraj%2C%0A%0AI%20would%20like%20to%20join%20the%20Founding%20Creator%20Pilot.%0A%0AMy%20name%3A%0ACity%2FState%3A%0AContent%20niche%3A%0APlatforms%3A%0ASocial%20profile%20links%3A%0A%0AThank%20you.">Apply by email</a>
+        <a class="button button-secondary" href="mailto:vyomarajai@gmail.com?subject=Brand%20or%20Business%20Enquiry">Brand / business enquiry</a>
+      </div>
+      <p style="color:var(--muted);font-size:12px;margin-top:22px">vyomarajai@gmail.com</p>
     </section>
   </main>
 
